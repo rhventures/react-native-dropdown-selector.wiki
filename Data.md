@@ -8,19 +8,16 @@ const data: Data = {
 };
 ```
 
-### `label` (required)
+## `label` (required)
+**Type:** `string | React.JSX.Element` <br /><br />
+The value of the item shown in the selector. <br /><br />
 
-The value of the item shown in the selector. <br />
-Type: `string | JSX.Element`
+## `priority`
+**Type:** `boolean` <br />
+**Default value:** `undefined` <br /><br />
+If enabled, the element will move to the top of the list regardless of its current position. <br /><br />
 
-### `priority`
-
-If enabled, the element will move to the top of the list regardless of its current position. <br />
-Type: `boolean` <br />
-**Default value:** `undefined`
-
-### `data`
-
-Additional data for the item. This is not directly used by the Selector component. <br />
-Type: `object` <br />
-**Default value:** `undefined`
+## `data`
+**Type:** `object` <br />
+**Default value:** `undefined` <br /><br />
+Additional data for the item. This is not directly used by the Selector component.
