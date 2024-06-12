@@ -7,12 +7,12 @@ Follow the `Installing dependencies` section at [React Native: Set Up Your Envir
 
 There are 2 ways to do this, **SSH** or **HTTPS**.
 
-### SSH:
+### SSH
 Use this command in terminals like Git Bash, Ubuntu, Powershell, etc.
 ```
 git clone git@github.com:rhventures/react-native-dropdown-selector.git
 ```
-### HTTPS:
+### HTTPS
 Use this link in IDEs like VSCode, IntelliJ, etc. to clone directly.
 ```
 https://github.com/rhventures/react-native-dropdown-selector.git
