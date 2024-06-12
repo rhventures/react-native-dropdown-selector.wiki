@@ -25,4 +25,4 @@ Create a react native project with `example/App.tsx` as the main file. Running t
 
 ## Development
 
-To contribute to the development of this project, please refer to the [development guide](docs/Development.md).
+To contribute to the development of this project, please refer to the [development guide](Development).
