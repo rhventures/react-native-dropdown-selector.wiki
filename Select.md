@@ -28,8 +28,14 @@ Sample usage:
 <br />
 
 ## `data` (required)
-**Type:** [`Data[]`](https://github.com/rhventures/react-native-dropdown-selector/wiki/Data) <br /><br />
+**Type:** <code>[Data](https://github.com/rhventures/react-native-dropdown-selector/wiki/Data)[]</code> <br /><br />
 Holds the items used for the Selector.
+<br /><br />
+
+## `onSelect` (required)
+
+**Type:** <code>Function (data: [Data](https://github.com/rhventures/react-native-dropdown-selector/wiki/Data)) => void</code> <br /><br />
+Called when the user selects an item from the selector.
 <br /><br />
 
 ## `defaultValue`
