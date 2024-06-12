@@ -14,9 +14,9 @@ A custom react native component for dropdown lists. Emulates some functionality 
 
 Create a react native project with `example/App.tsx` as the main file. Running the application will look similar to the screenshots below.
 
-<img src="./assets/demo-top.png" height="350px" />
-<img src="./assets/demo-bottom.png" height="350px" />
-<img src="./assets/demo-interaction.gif" height="350px" />
+<img src="../blob/main/assets/demo-dropdown.png" height="350px" />
+<img src=".../blob/main/assets/demo-dropdown.png" height="350px" />
+<img src="..../blob/main/assets/demo-dropdown.png" height="350px" />
 
 ## Components
 
