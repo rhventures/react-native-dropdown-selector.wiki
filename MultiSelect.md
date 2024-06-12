@@ -40,7 +40,7 @@
 <br />
 
 ## Required Props
-These props are required to be utilized or else the selector will not function.
+These props are required to be utilized for the selector to function.
 
 ### `data`
 **Type:** <code>[Data](https://github.com/rhventures/react-native-dropdown-selector/wiki/Data)[]</code> <br /><br />
