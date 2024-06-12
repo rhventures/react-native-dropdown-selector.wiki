@@ -28,13 +28,13 @@ Sample usage:
 <br />
 
 ## `data` (required)
-**Type:** `Data[]` <br /><br />
+**Type:** [`Data[]`](https://github.com/rhventures/react-native-dropdown-selector/wiki/Data) <br /><br />
 Holds the items used for the Selector.
 <br /><br />
 
 ## `defaultValue`
 
-**Type:** `Data` <br />
+**Type:** [`Data`](https://github.com/rhventures/react-native-dropdown-selector/wiki/Data) <br />
 **Default value:** `undefined` <br /><br />
 Choose an item to be selected before the user interacts with the Selector.
 <br /><br />
@@ -48,14 +48,14 @@ The height of the dropdown list.
 
 ## `placeholderText`
 
-**Type:** `string | JSX.Element` <br />
+**Type:** `string | React.JSX.Element` <br />
 **Default value:** `'Click me'` <br /><br />
 Replace the default Selector text when an item hasn't been selected.
 <br /><br />
 
 ## `boxStyle`
 
-**Type:** `ViewStyle` <br />
+**Type:** [`ViewStyle`](https://reactnative.dev/docs/view-style-props) <br />
 **Default value:** 
 ```tsx
 {
@@ -80,7 +80,7 @@ Custom styles for the main Selector box.
 
 ## `boxTextStyle`
 
-**Type:** `ViewStyle` <br />
+**Type:** [`ViewStyle`](https://reactnative.dev/docs/view-style-props) <br />
 **Default value:** 
 ```tsx
 {
@@ -95,7 +95,7 @@ Custom styles for the text inside the main Selector box.
 
 ## `listStyle`
 
-**Type:** `ViewStyle` <br />
+**Type:** [`ViewStyle`](https://reactnative.dev/docs/view-style-props) <br />
 **Default value:** 
 ```tsx
 {
@@ -110,7 +110,7 @@ Custom styles for the Selector dropdown list.
 
 ## `listTextStyle`
 
-**Type:** `ViewStyle` <br />
+**Type:** [`ViewStyle`](https://reactnative.dev/docs/view-style-props) <br />
 **Default value:** 
 ```tsx
 {
@@ -124,7 +124,7 @@ Custom styles for the text inside the Selector dropdown list.
 
 ## `selectedItemStyle`
 
-**Type:** `ViewStyle` <br />
+**Type:** [`ViewStyle`](https://reactnative.dev/docs/view-style-props) <br />
 **Default value:** 
 ```tsx
 {
@@ -137,6 +137,6 @@ Custom styles for the active item inside the Selector dropdown list.
 
 ## `dropdownArrowColor`
 
-**Type:** `ColorValue` <br />
+**Type:** [`ColorValue`](https://reactnative.dev/docs/colors) <br />
 **Default value:** `black` or `white` for dark mode <br /><br />
 Custom color for the dropdown arrow inside the main Selector box.
