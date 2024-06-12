@@ -20,8 +20,8 @@ Create a react native project with `example/App.tsx` as the main file. Running t
 
 ## Components
 
-- [Select](https://github.com/rhventures/react-native-dropdown-selector/wiki/Select)
-- [MultiSelect](https://github.com/rhventures/react-native-dropdown-selector/wiki/MultiSelect)
+- [Select](Select)
+- [MultiSelect](MultiSelect)
 
 ## Development
 
