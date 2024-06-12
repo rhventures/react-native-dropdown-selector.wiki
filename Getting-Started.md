@@ -20,7 +20,7 @@ const data: Data[] = [
 ```
 <br />
 
-## Define your onSelect function
+## Define your `onSelect` function
 This function will be called every time an item gets selected. The parameter is the item that was selected.
 
 ```tsx
