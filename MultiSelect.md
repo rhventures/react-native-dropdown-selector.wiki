@@ -1,0 +1,192 @@
+Sample usage:
+```tsx
+<MultiSelect
+  data={data}
+  onSelect={console.log}
+  defaultValue={data}
+  listHeight={300}
+  placeholderText='Hello!'
+  boxStyle={{
+    backgroundColor: '#48c',
+  }}
+  boxTextStyle={{
+    fontFamily: 'times new roman',
+  }}
+  boxTextHighlightStyle={{
+    backgroundColor: 'darkgreen',
+  }}
+  listStyle={{
+    backgroundColor: '#abc',
+  }}
+  listTextStyle={{
+    color: 'brown',
+    fontFamily: 'times new roman',
+  }}
+  selectedItemStyle={{
+    backgroundColor: 'green',
+  }}
+  dropdownArrowColor='darkgreen'
+  clearButtonStyle={{
+    backgroundColor: 'darkgreen',
+  }}
+  clearButtonIconColor='#abc'
+/>
+```
+<br />
+
+## `data` (required)
+**Type:** [`Data[]`](https://github.com/rhventures/react-native-dropdown-selector/wiki/Data) <br /><br />
+Holds the items used for the Selector.
+<br /><br />
+
+## `defaultValue`
+
+**Type:** [`Data`](https://github.com/rhventures/react-native-dropdown-selector/wiki/Data) <br />
+**Default value:** `undefined` <br /><br />
+Choose an item to be selected before the user interacts with the Selector.
+<br /><br />
+
+## `listHeight`
+
+**Type:** `number` <br />
+**Default value:** `200` <br /><br />
+The height of the dropdown list.
+<br /><br />
+
+## `placeholderText`
+
+**Type:** `string | React.JSX.Element` <br />
+**Default value:** `'Click me'` <br /><br />
+Replace the default Selector text when an item hasn't been selected.
+<br /><br />
+
+## `boxStyle`
+
+**Type:** [`ViewStyle`](https://reactnative.dev/docs/view-style-props) <br />
+**Default value:** 
+```tsx
+{
+  display: 'flex',
+  flexDirection: 'row',
+  justifyContent: 'flex-start',
+  alignItems: 'center',
+  alignContent: 'space-between',
+  paddingVertical: 4,
+  paddingLeft: 8,
+  paddingRight: 24,
+  borderColor: 'black',
+  borderWidth: 0.5,
+  margin: 5,
+  backgroundColor: 'white', // '#444' for dark mode
+  overflow: 'hidden',
+  flexWrap: 'wrap',
+}
+```
+Custom styles for the main Selector box.
+<br /><br />
+
+## `boxTextStyle`
+
+**Type:** [`ViewStyle`](https://reactnative.dev/docs/view-style-props) <br />
+**Default value:** 
+```tsx
+{
+  fontSize: 16,
+  overflow: 'hidden',
+  color: '#444', // '#ddd' for dark mode
+  marginVertical: 4,
+}
+```
+Custom styles for the text inside the main Selector box.
+<br /><br />
+
+## `boxTextHighlightStyle`
+
+**Type:** [`ViewStyle`](https://reactnative.dev/docs/view-style-props) <br />
+**Default value:** 
+```tsx
+{
+  backgroundColor: '#ccc', // '#222' for dark mode
+  paddingHorizontal: 8,
+  paddingVertical: 2,
+  borderRadius: 12,
+  marginRight: 6,
+  marginVertical: 2,
+}
+```
+Custom styles for the text highlight inside the main Selector box.
+<br /><br />
+
+## `listStyle`
+
+**Type:** [`ViewStyle`](https://reactnative.dev/docs/view-style-props) <br />
+**Default value:** 
+```tsx
+{
+  backgroundColor: 'white', // '#444' for dark mode
+  borderColor: 'black',
+  borderWidth: 0.5,
+  overflow: 'hidden',
+}
+```
+Custom styles for the Selector dropdown list.
+<br /><br />
+
+## `listTextStyle`
+
+**Type:** [`ViewStyle`](https://reactnative.dev/docs/view-style-props) <br />
+**Default value:** 
+```tsx
+{
+  fontSize: 16,
+  paddingLeft: 8,
+  color: '#444', // '#ddd' for dark mode
+}
+```
+Custom styles for the text inside the Selector dropdown list.
+<br /><br />
+
+## `selectedItemStyle`
+
+**Type:** [`ViewStyle`](https://reactnative.dev/docs/view-style-props) <br />
+**Default value:** 
+```tsx
+{
+  backgroundColor: 'lightblue',
+  fontWeight: 'bold',
+}
+```
+Custom styles for the active item inside the Selector dropdown list.
+<br /><br />
+
+## `dropdownArrowColor`
+
+**Type:** [`ColorValue`](https://reactnative.dev/docs/colors) <br />
+**Default value:** `black` or `white` for dark mode <br /><br />
+Custom color for the dropdown arrow inside the main Selector box.
+<br /><br />
+
+## `clearButtonStyle`
+
+**Type:** [`ViewStyle`](https://reactnative.dev/docs/view-style-props) <br />
+**Default value:** 
+```tsx
+{
+  width: 40,
+  height: 40,
+  backgroundColor: 'white', // '#444' for dark mode
+  position: 'absolute',
+  borderColor: 'black',
+  borderWidth: 0.5,
+  borderRadius: 8,
+  right: 5,
+}
+```
+Custom color for the clear button.
+<br /><br />
+
+## `clearButtonIconColor`
+
+**Type:** [`ColorValue`](https://reactnative.dev/docs/colors) <br />
+**Default value:** `black` or `white` for dark mode <br /><br />
+Custom color for the icon inside the clear button.
