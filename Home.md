@@ -17,3 +17,12 @@ Create a react native project with `example/App.tsx` as the main file. Running t
 <img src="assets/demo-top.png" height="350px" />
 <img src="assets/demo-bottom.png" height="350px" />
 <img src="assets/demo-interaction.gif" height="350px" />
+
+## Components
+
+- Select
+- MultiSelect
+
+## Development
+
+To contribute to the development of this project, please refer to the [development guide](./docs/Development.md).
