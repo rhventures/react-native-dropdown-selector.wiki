@@ -8,7 +8,7 @@ const data: Data = {
 };
 ```
 
-### `label` **(required)**
+### `label` (required)
 
 The value of the item shown in the selector. <br />
 Type: `string | JSX.Element`
