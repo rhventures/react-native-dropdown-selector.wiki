@@ -1,10 +1,13 @@
 All example code is written in TypeScript. <br />
+
+## Importing what you need
 Begin by importing the Selector component and Data type.
 
 ```tsx
 import Selector, { Data } from 'react-native-dropdown-selector';
 ```
 
+## Initialize your data
 Define your Data array. The label field is required for each entry, but priority and data are optional.
 
 ```tsx
@@ -15,14 +18,15 @@ const data: Data[] = [
 ];
 ```
 
-Define your onSelect function. Your function will only take in a Data object.
+## Define your onSelect function
+This function will be called every time an item gets selected. The parameter is the item that was selected.
 
 ```tsx
 const onDataSelect = (data: Data) => {
   // Do something
 };
 ```
-
+## Using the selector
 Add a Selector component to your view.
 
 ```tsx
@@ -33,4 +37,4 @@ Add a Selector component to your view.
 </>
 ```
 
-That's it! Run your app to see the selector in action.
+### That's it! Run your app to see the selector in action.
