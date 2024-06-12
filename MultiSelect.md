@@ -43,7 +43,7 @@ Holds the items used for the Selector.
 
 **Type:** [`Data[]`](https://github.com/rhventures/react-native-dropdown-selector/wiki/Data) <br />
 **Default value:** `undefined` <br /><br />
-Choose an item to be selected before the user interacts with the Selector.
+Choose a group of items to be selected before the user interacts with the Selector.
 <br /><br />
 
 ## `listHeight`
