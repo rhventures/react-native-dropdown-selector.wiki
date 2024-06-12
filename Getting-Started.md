@@ -6,6 +6,7 @@ Begin by importing the Selector component and Data type.
 ```tsx
 import Selector, { Data } from 'react-native-dropdown-selector';
 ```
+<br />
 
 ## Initialize your data
 Define your Data array. The label field is required for each entry, but priority and data are optional.
@@ -17,6 +18,7 @@ const data: Data[] = [
   { label: 'Item 3', priority: true },
 ];
 ```
+<br />
 
 ## Define your onSelect function
 This function will be called every time an item gets selected. The parameter is the item that was selected.
@@ -26,6 +28,8 @@ const onDataSelect = (data: Data) => {
   // Do something
 };
 ```
+<br />
+
 ## Using the selector
 Add a Selector component to your view.
 
@@ -36,5 +40,6 @@ Add a Selector component to your view.
   <Selector.MultiSelect data={data} onSelect={onMultiDataSelect} />
 </>
 ```
+<br />
 
 **That's it! Run your app to see the selector in action.**
