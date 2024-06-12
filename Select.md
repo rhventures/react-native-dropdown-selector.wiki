@@ -3,6 +3,7 @@ Sample usage:
 <Select
   data={data}
   onSelect={console.log}
+
   defaultValue={data[0]}
   listHeight={300}
   placeholderText='Hello!'
