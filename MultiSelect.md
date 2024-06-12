@@ -1,4 +1,4 @@
-### Sample usage
+### Sample Usage
 ```tsx
 <MultiSelect
 
@@ -39,7 +39,7 @@
 ```
 <br />
 
-## Required props
+## Required Props
 These props are required to be utilized or else the selector will not function.
 
 ### `data`
@@ -53,7 +53,7 @@ Holds the items used for the Selector.
 Called when the user selects an item from the selector.
 <br /><br />
 
-## Optional props
+## Optional Props
 These props are not required, but may add functionality that can be helpful.
 
 ### `defaultValue`
