@@ -1,9 +1,12 @@
-Sample usage:
+## Sample usage:
 ```tsx
 <MultiSelect
+
+  //required
   data={data}
   onSelect={console.log}
 
+  //optional
   defaultValue={data}
   listHeight={300}
   placeholderText='Hello!'
@@ -31,43 +34,50 @@ Sample usage:
     backgroundColor: 'darkgreen',
   }}
   clearButtonIconColor='#abc'
+
 />
 ```
 <br />
 
-## `data` (required)
+## Required props
+These props are required to be utilized or else the selector will not function.
+
+### `data`
 **Type:** <code>[Data](https://github.com/rhventures/react-native-dropdown-selector/wiki/Data)[]</code> <br /><br />
 Holds the items used for the Selector.
 <br /><br />
 
-## `onSelect` (required)
+### `onSelect`
 
 **Type:** <code>Function (data: [Data](https://github.com/rhventures/react-native-dropdown-selector/wiki/Data)[]) => void</code> <br /><br />
 Called when the user selects an item from the selector.
 <br /><br />
 
-## `defaultValue`
+## Optional props
+These props are not required, but may add functionality that can be helpful.
+
+### `defaultValue`
 
 **Type:** <code>[Data](https://github.com/rhventures/react-native-dropdown-selector/wiki/Data)[]</code> <br />
 **Default value:** `undefined` <br /><br />
 Choose a group of items to be selected before the user interacts with the Selector.
 <br /><br />
 
-## `listHeight`
+### `listHeight`
 
 **Type:** `number` <br />
 **Default value:** `200` <br /><br />
 The height of the dropdown list.
 <br /><br />
 
-## `placeholderText`
+### `placeholderText`
 
 **Type:** <code>string | [React.JSX.Element](https://reactnative.dev/docs/intro-react#jsx)</code> <br />
 **Default value:** `'Click me'` <br /><br />
 Replace the default Selector text when an item hasn't been selected.
 <br /><br />
 
-## `boxStyle`
+### `boxStyle`
 
 **Type:** [`ViewStyle`](https://reactnative.dev/docs/view-style-props) <br />
 **Default value:** 
@@ -92,7 +102,7 @@ Replace the default Selector text when an item hasn't been selected.
 Custom styles for the main Selector box.
 <br /><br />
 
-## `boxTextStyle`
+### `boxTextStyle`
 
 **Type:** [`ViewStyle`](https://reactnative.dev/docs/view-style-props) <br />
 **Default value:** 
@@ -107,7 +117,7 @@ Custom styles for the main Selector box.
 Custom styles for the text inside the main Selector box.
 <br /><br />
 
-## `boxTextHighlightStyle`
+### `boxTextHighlightStyle`
 
 **Type:** [`ViewStyle`](https://reactnative.dev/docs/view-style-props) <br />
 **Default value:** 
@@ -124,7 +134,7 @@ Custom styles for the text inside the main Selector box.
 Custom styles for the text highlight inside the main Selector box.
 <br /><br />
 
-## `listStyle`
+### `listStyle`
 
 **Type:** [`ViewStyle`](https://reactnative.dev/docs/view-style-props) <br />
 **Default value:** 
@@ -139,7 +149,7 @@ Custom styles for the text highlight inside the main Selector box.
 Custom styles for the Selector dropdown list.
 <br /><br />
 
-## `listTextStyle`
+### `listTextStyle`
 
 **Type:** [`ViewStyle`](https://reactnative.dev/docs/view-style-props) <br />
 **Default value:** 
@@ -153,7 +163,7 @@ Custom styles for the Selector dropdown list.
 Custom styles for the text inside the Selector dropdown list.
 <br /><br />
 
-## `selectedItemStyle`
+### `selectedItemStyle`
 
 **Type:** [`ViewStyle`](https://reactnative.dev/docs/view-style-props) <br />
 **Default value:** 
@@ -166,14 +176,14 @@ Custom styles for the text inside the Selector dropdown list.
 Custom styles for the active item inside the Selector dropdown list.
 <br /><br />
 
-## `dropdownArrowColor`
+### `dropdownArrowColor`
 
 **Type:** [`ColorValue`](https://reactnative.dev/docs/colors) <br />
 **Default value:** `black` or `white` for dark mode <br /><br />
 Custom color for the dropdown arrow inside the main Selector box.
 <br /><br />
 
-## `clearButtonStyle`
+### `clearButtonStyle`
 
 **Type:** [`ViewStyle`](https://reactnative.dev/docs/view-style-props) <br />
 **Default value:** 
@@ -192,7 +202,7 @@ Custom color for the dropdown arrow inside the main Selector box.
 Custom color for the clear button.
 <br /><br />
 
-## `clearButtonIconColor`
+### `clearButtonIconColor`
 
 **Type:** [`ColorValue`](https://reactnative.dev/docs/colors) <br />
 **Default value:** `black` or `white` for dark mode <br /><br />
