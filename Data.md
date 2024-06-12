@@ -7,6 +7,7 @@ const data: Data = {
   data: { country: 'USA' },
 };
 ```
+<br />
 
 ## `label` (required)
 **Type:** `string | React.JSX.Element` <br /><br />
