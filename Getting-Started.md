@@ -37,4 +37,4 @@ Add a Selector component to your view.
 </>
 ```
 
-### That's it! Run your app to see the selector in action.
+**That's it! Run your app to see the selector in action.**
