@@ -3,6 +3,7 @@ Sample usage:
 <MultiSelect
   data={data}
   onSelect={console.log}
+
   defaultValue={data}
   listHeight={300}
   placeholderText='Hello!'
