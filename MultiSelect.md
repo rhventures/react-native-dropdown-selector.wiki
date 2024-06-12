@@ -1,4 +1,4 @@
-## Sample usage:
+## Sample usage
 ```tsx
 <MultiSelect
 
