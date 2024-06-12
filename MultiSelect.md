@@ -41,6 +41,7 @@
 
 ## Required Props
 These props are required to be utilized for the selector to function.
+<br /><br />
 
 ### `data`
 **Type:** <code>[Data](https://github.com/rhventures/react-native-dropdown-selector/wiki/Data)[]</code> <br /><br />
@@ -55,6 +56,7 @@ Called when the user selects an item from the selector.
 
 ## Optional Props
 These props are not required, but may add functionality that can be helpful.
+<br /><br />
 
 ### `defaultValue`
 
