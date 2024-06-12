@@ -62,7 +62,7 @@ The height of the dropdown list.
 
 ## `placeholderText`
 
-**Type:** `string | React.JSX.Element` <br />
+**Type:** <code>string | [React.JSX.Element](https://reactnative.dev/docs/intro-react#jsx)</code> <br />
 **Default value:** `'Click me'` <br /><br />
 Replace the default Selector text when an item hasn't been selected.
 <br /><br />
