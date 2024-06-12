@@ -1,5 +1,4 @@
 Sample usage:
-
 ```tsx
 <Select
   data={data}
@@ -29,35 +28,33 @@ Sample usage:
 <br />
 
 ## `data` (required)
-
-Holds the items used for the Selector. <br />
-**Type:** `Data[]`
+**Type:** `Data[]` <br /><br />
+Holds the items used for the Selector.
 <br /><br />
 
 ## `defaultValue`
 
-Choose an item to be selected before the user interacts with the Selector. <br />
-**Type:** `Data` (single select) or `Data[]` (multi select) <br />
-**Default value:** `undefined`
+**Type:** `Data` <br />
+**Default value:** `undefined` <br /><br />
+Choose an item to be selected before the user interacts with the Selector.
 <br /><br />
 
 ## `listHeight`
 
-The height of the dropdown list. <br />
 **Type:** `number` <br />
-**Default value:** `200`
+**Default value:** `200` <br /><br />
+The height of the dropdown list.
 <br /><br />
 
 ## `placeholderText`
 
-Replace the default Selector text when an item hasn't been selected. <br />
 **Type:** `string | JSX.Element` <br />
-**Default value:** `'Click me'`
+**Default value:** `'Click me'` <br /><br />
+Replace the default Selector text when an item hasn't been selected.
 <br /><br />
 
 ## `boxStyle`
 
-Custom styles for the main Selector box. <br />
 **Type:** `ViewStyle` <br />
 **Default value:** 
 ```tsx
@@ -78,11 +75,11 @@ Custom styles for the main Selector box. <br />
   flexWrap: 'wrap',
 }
 ```
-<br />
+Custom styles for the main Selector box.
+<br /><br />
 
 ## `boxTextStyle`
 
-Custom styles for the text inside the main Selector box. <br />
 **Type:** `ViewStyle` <br />
 **Default value:** 
 ```tsx
@@ -93,11 +90,11 @@ Custom styles for the text inside the main Selector box. <br />
   marginVertical: 4,
 }
 ```
-<br />
+Custom styles for the text inside the main Selector box.
+<br /><br />
 
 ## `listStyle`
 
-Custom styles for the Selector dropdown list. <br />
 **Type:** `ViewStyle` <br />
 **Default value:** 
 ```tsx
@@ -108,11 +105,11 @@ Custom styles for the Selector dropdown list. <br />
   overflow: 'hidden',
 }
 ```
-<br />
+Custom styles for the Selector dropdown list.
+<br /><br />
 
 ## `listTextStyle`
 
-Custom styles for the text inside the Selector dropdown list. <br />
 **Type:** `ViewStyle` <br />
 **Default value:** 
 ```tsx
@@ -122,11 +119,11 @@ Custom styles for the text inside the Selector dropdown list. <br />
   color: '#444', // '#ddd' for dark mode
 }
 ```
-<br />
+Custom styles for the text inside the Selector dropdown list.
+<br /><br />
 
 ## `selectedItemStyle`
 
-Custom styles for the active item inside the Selector dropdown list. <br />
 **Type:** `ViewStyle` <br />
 **Default value:** 
 ```tsx
@@ -135,10 +132,11 @@ Custom styles for the active item inside the Selector dropdown list. <br />
   fontWeight: 'bold',
 }
 ```
-<br />
+Custom styles for the active item inside the Selector dropdown list.
+<br /><br />
 
 ## `dropdownArrowColor`
 
-Custom color for the dropdown arrow inside the main Selector box. <br />
 **Type:** `ColorValue` <br />
-**Default value:** `black` or `white` for dark mode
+**Default value:** `black` or `white` for dark mode <br /><br />
+Custom color for the dropdown arrow inside the main Selector box.
