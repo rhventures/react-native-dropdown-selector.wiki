@@ -1,4 +1,4 @@
-Sample usage:
+### Sample Usage
 
 ```tsx
 const data: Data = {
