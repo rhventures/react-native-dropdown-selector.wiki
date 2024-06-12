@@ -1,4 +1,4 @@
-Sample usage:
+### Sample Usage
 ```tsx
 <Select
   data={data}
@@ -28,39 +28,45 @@ Sample usage:
 ```
 <br />
 
-## `data` (required)
+## Required Props
+These props are required to be utilized for the selector to function.
+
+### `data` (required)
 **Type:** <code>[Data](https://github.com/rhventures/react-native-dropdown-selector/wiki/Data)[]</code> <br /><br />
 Holds the items used for the Selector.
 <br /><br />
 
-## `onSelect` (required)
+### `onSelect` (required)
 
 **Type:** <code>Function (data: [Data](https://github.com/rhventures/react-native-dropdown-selector/wiki/Data)) => void</code> <br /><br />
 Called when the user selects an item from the selector.
 <br /><br />
 
-## `defaultValue`
+## Optional Props
+These props are not required, but may add functionality that can be helpful.
+
+### `defaultValue`
 
 **Type:** [`Data`](https://github.com/rhventures/react-native-dropdown-selector/wiki/Data) <br />
 **Default value:** `undefined` <br /><br />
 Choose an item to be selected before the user interacts with the Selector.
 <br /><br />
 
-## `listHeight`
+### `listHeight`
 
 **Type:** `number` <br />
 **Default value:** `200` <br /><br />
 The height of the dropdown list.
 <br /><br />
 
-## `placeholderText`
+### `placeholderText`
 
 **Type:** <code>string | [React.JSX.Element](https://reactnative.dev/docs/intro-react#jsx)</code> <br />
 **Default value:** `'Click me'` <br /><br />
 Replace the default Selector text when an item hasn't been selected.
 <br /><br />
 
-## `boxStyle`
+### `boxStyle`
 
 **Type:** [`ViewStyle`](https://reactnative.dev/docs/view-style-props) <br />
 **Default value:** 
@@ -85,7 +91,7 @@ Replace the default Selector text when an item hasn't been selected.
 Custom styles for the main Selector box.
 <br /><br />
 
-## `boxTextStyle`
+### `boxTextStyle`
 
 **Type:** [`ViewStyle`](https://reactnative.dev/docs/view-style-props) <br />
 **Default value:** 
@@ -100,7 +106,7 @@ Custom styles for the main Selector box.
 Custom styles for the text inside the main Selector box.
 <br /><br />
 
-## `listStyle`
+### `listStyle`
 
 **Type:** [`ViewStyle`](https://reactnative.dev/docs/view-style-props) <br />
 **Default value:** 
@@ -115,7 +121,7 @@ Custom styles for the text inside the main Selector box.
 Custom styles for the Selector dropdown list.
 <br /><br />
 
-## `listTextStyle`
+### `listTextStyle`
 
 **Type:** [`ViewStyle`](https://reactnative.dev/docs/view-style-props) <br />
 **Default value:** 
@@ -129,7 +135,7 @@ Custom styles for the Selector dropdown list.
 Custom styles for the text inside the Selector dropdown list.
 <br /><br />
 
-## `selectedItemStyle`
+### `selectedItemStyle`
 
 **Type:** [`ViewStyle`](https://reactnative.dev/docs/view-style-props) <br />
 **Default value:** 
@@ -142,7 +148,7 @@ Custom styles for the text inside the Selector dropdown list.
 Custom styles for the active item inside the Selector dropdown list.
 <br /><br />
 
-## `dropdownArrowColor`
+### `dropdownArrowColor`
 
 **Type:** [`ColorValue`](https://reactnative.dev/docs/colors) <br />
 **Default value:** `black` or `white` for dark mode <br /><br />
