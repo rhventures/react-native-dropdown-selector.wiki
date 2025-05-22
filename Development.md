@@ -1,6 +1,6 @@
 ## Environment Setup
 
-Follow the `Installing dependencies` section at [React Native: Set Up Your Environment](https://reactnative.dev/docs/set-up-your-environment).
+Follow the instructions at [React Native: Set Up Your Environment](https://reactnative.dev/docs/set-up-your-environment).
 <br /><br />
 
 ## Clone the Repository
@@ -41,6 +41,6 @@ Run the following command while inside the `./example` directory. If using an em
 npm run android
 ```
 
-The example app should show up on your phone or emulator if you followed all the steps in the `Installing dependencies` section at [React Native: Set Up Your Environment](https://reactnative.dev/docs/set-up-your-environment).
+The example app should show up on your phone or emulator if you followed all the steps in [React Native: Set Up Your Environment](https://reactnative.dev/docs/set-up-your-environment).
 
 Now, you should see changes you make to the component and example app show up on your device or emulator.
