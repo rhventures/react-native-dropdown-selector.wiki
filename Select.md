@@ -1,4 +1,4 @@
-### Sample Usage
+## Sample Usage
 ```tsx
 <Select
   data={data}
@@ -34,13 +34,13 @@ These props are required to be utilized for the selector to function.
 
 ### `data`
 **Type:** <code>[Data](https://github.com/rhventures/react-native-dropdown-selector/wiki/Data)[]</code> <br /><br />
-Holds the items used for the Selector.
+The items the user will be able to select from.
 <br /><br />
 
 ### `onSelect`
 
 **Type:** <code>Function (data: [Data](https://github.com/rhventures/react-native-dropdown-selector/wiki/Data)) => void</code> <br /><br />
-Called when the user selects an item from the selector.
+The function that is called when the user selects an item from the Selector.
 <br /><br />
 
 ## Optional Props
@@ -51,7 +51,7 @@ These props are not required, but may add functionality that can be helpful.
 
 **Type:** [`Data`](https://github.com/rhventures/react-native-dropdown-selector/wiki/Data) <br />
 **Default value:** `undefined` <br /><br />
-Choose an item to be selected before the user interacts with the Selector.
+An item that is selected before the user interacts with the Selector.
 <br /><br />
 
 ### `listHeight`
@@ -65,7 +65,7 @@ The height of the dropdown list.
 
 **Type:** <code>string | [React.JSX.Element](https://reactnative.dev/docs/intro-react#jsx)</code> <br />
 **Default value:** `'Click me'` <br /><br />
-Replace the default Selector text when an item hasn't been selected.
+The Selector text displayed when no item has been selected.
 <br /><br />
 
 ### `boxStyle`

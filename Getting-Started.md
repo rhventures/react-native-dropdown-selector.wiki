@@ -1,7 +1,7 @@
 All example code is written in TypeScript. <br />
 
 ## Importing what you need
-Begin by importing the Selector component and Data type.
+Import the Selector component and Data type.
 
 ```tsx
 import Selector, { Data } from 'react-native-dropdown-selector';
@@ -21,7 +21,7 @@ const data: Data[] = [
 <br />
 
 ## Define your `onSelect` function
-This function will be called every time an item gets selected. The parameter is the item that was selected.
+Create a function that will be called every time an item gets selected. The parameter `data` is the item that was selected.
 
 ```tsx
 const onDataSelect = (data: Data) => {
@@ -31,7 +31,7 @@ const onDataSelect = (data: Data) => {
 <br />
 
 ## Using the selector
-Add a Selector component to your view.
+Add a Selector component to your view using the previously created array and function.
 
 ```tsx
 <>

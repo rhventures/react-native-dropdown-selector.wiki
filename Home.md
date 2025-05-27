@@ -5,7 +5,7 @@ A custom react native component for dropdown lists. Emulates some functionality 
 ## Features
 
 - Cross-platform uniformity
-- Select one or more items from the list
+- Select one or more items from a list
 - Support for custom component styling
 - Import data with versatile structure
 - Item prioritization
