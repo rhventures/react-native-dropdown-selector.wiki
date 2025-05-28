@@ -58,11 +58,24 @@ The function that is called when the user selects an item from the Selector.
 These props are not required, but may add functionality that can be helpful.
 <br /><br />
 
+### `onRemove`
+**Type:** <code>Function (data: [Data](https://github.com/rhventures/react-native-dropdown-selector/wiki/Data)[]) => void</code> <br /><br />
+**Default value:** `undefined` <br /><br />
+The function that is called when the user deselects an item from the Selector.
+<br /><br />
+
 ### `defaultValue`
 
 **Type:** <code>[Data](https://github.com/rhventures/react-native-dropdown-selector/wiki/Data)[]</code> <br />
 **Default value:** `undefined` <br /><br />
 A group of items that are selected before the user interacts with the Selector.
+<br /><br />
+
+### `disabled`
+
+**Type:** `boolean` <br />
+**Default value:** `false` <br /><br />
+A boolean representing if the user is unable to interact with the Selector.
 <br /><br />
 
 ### `listHeight`
@@ -79,6 +92,13 @@ The height of the dropdown list.
 The Selector text displayed when no items have been selected.
 <br /><br />
 
+### `searchable`
+
+**Type:** `boolean` <br />
+**Default value:** `false` <br /><br />
+A boolean representing if there should be a search bar for the Selector.
+<br /><br />
+
 ### `boxStyle`
 
 **Type:** [`ViewStyle`](https://reactnative.dev/docs/view-style-props) <br />
@@ -93,10 +113,8 @@ The Selector text displayed when no items have been selected.
   paddingVertical: 4,
   paddingLeft: 8,
   paddingRight: 24,
-  borderColor: 'black',
   borderWidth: 0.5,
   margin: 5,
-  backgroundColor: 'white', // '#444' for dark mode
   overflow: 'hidden',
   flexWrap: 'wrap',
 }
@@ -106,13 +124,12 @@ Custom styles for the main Selector box.
 
 ### `boxTextStyle`
 
-**Type:** [`ViewStyle`](https://reactnative.dev/docs/view-style-props) <br />
+**Type:** [`TextStyle`](https://reactnative.dev/docs/text-style-props) <br />
 **Default value:** 
 ```tsx
 {
   fontSize: 16,
   overflow: 'hidden',
-  color: '#444', // '#ddd' for dark mode
   marginVertical: 4,
 }
 ```
@@ -125,7 +142,6 @@ Custom styles for the text inside the main Selector box.
 **Default value:** 
 ```tsx
 {
-  backgroundColor: '#ccc', // '#222' for dark mode
   paddingHorizontal: 8,
   paddingVertical: 2,
   borderRadius: 12,
@@ -142,8 +158,7 @@ Custom styles for the text highlight inside the main Selector box.
 **Default value:** 
 ```tsx
 {
-  backgroundColor: 'white', // '#444' for dark mode
-  borderColor: 'black',
+  position: 'absolute',
   borderWidth: 0.5,
   overflow: 'hidden',
 }
@@ -153,13 +168,12 @@ Custom styles for the Selector dropdown list.
 
 ### `listTextStyle`
 
-**Type:** [`ViewStyle`](https://reactnative.dev/docs/view-style-props) <br />
+**Type:** [`TextStyle`](https://reactnative.dev/docs/text-style-props) <br />
 **Default value:** 
 ```tsx
 {
   fontSize: 16,
   paddingLeft: 8,
-  color: '#444', // '#ddd' for dark mode
 }
 ```
 Custom styles for the text inside the Selector dropdown list.
@@ -167,11 +181,10 @@ Custom styles for the text inside the Selector dropdown list.
 
 ### `selectedItemStyle`
 
-**Type:** [`ViewStyle`](https://reactnative.dev/docs/view-style-props) <br />
+**Type:** [`TextStyle`](https://reactnative.dev/docs/text-style-props) <br />
 **Default value:** 
 ```tsx
 {
-  backgroundColor: 'lightblue',
   fontWeight: 'bold',
 }
 ```
@@ -193,9 +206,7 @@ Custom color for the dropdown arrow inside the main Selector box.
 {
   width: 40,
   height: 40,
-  backgroundColor: 'white', // '#444' for dark mode
   position: 'absolute',
-  borderColor: 'black',
   borderWidth: 0.5,
   borderRadius: 8,
   right: 5,
@@ -209,3 +220,25 @@ Custom color for the clear button.
 **Type:** [`ColorValue`](https://reactnative.dev/docs/colors) <br />
 **Default value:** `black` or `white` for dark mode <br /><br />
 Custom color for the icon inside the clear button.
+<br /><br />
+
+### `searchBoxStyle`
+
+**Type:** [`TextStyle`](https://reactnative.dev/docs/text-style-props) & [`ViewStyle`](https://reactnative.dev/docs/view-style-props) <br />
+**Default value:**
+```tsx
+{
+  paddingHorizontal: 8,
+  height: 40,
+  borderWidth: 1,
+  margin: 8,
+}
+```
+Cystom styles for the Selector search box.
+<br /><br />
+
+### `theme`
+
+**Type:** `'light'` | `'dark'` | `'system'` <br />
+**Default value:** `'system'` <br /><br />
+The theme of the application.

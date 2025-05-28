@@ -54,6 +54,13 @@ These props are not required, but may add functionality that can be helpful.
 An item that is selected before the user interacts with the Selector.
 <br /><br />
 
+### `disabled`
+
+**Type:** `boolean` <br />
+**Default value:** `false` <br /><br />
+A boolean representing if the user is unable to interact with the Selector.
+<br /><br />
+
 ### `listHeight`
 
 **Type:** `number` <br />
@@ -66,6 +73,13 @@ The height of the dropdown list.
 **Type:** <code>string | [React.JSX.Element](https://reactnative.dev/docs/intro-react#jsx)</code> <br />
 **Default value:** `'Click me'` <br /><br />
 The Selector text displayed when no item has been selected.
+<br /><br />
+
+### `searchable`
+
+**Type:** `boolean` <br />
+**Default value:** `false` <br /><br />
+A boolean representing if there should be a search bar for the Selector.
 <br /><br />
 
 ### `boxStyle`
@@ -82,10 +96,8 @@ The Selector text displayed when no item has been selected.
   paddingVertical: 4,
   paddingLeft: 8,
   paddingRight: 24,
-  borderColor: 'black',
   borderWidth: 0.5,
   margin: 5,
-  backgroundColor: 'white', // '#444' for dark mode
   overflow: 'hidden',
   flexWrap: 'wrap',
 }
@@ -95,13 +107,12 @@ Custom styles for the main Selector box.
 
 ### `boxTextStyle`
 
-**Type:** [`ViewStyle`](https://reactnative.dev/docs/view-style-props) <br />
+**Type:** [`TextStyle`](https://reactnative.dev/docs/text-style-props) <br />
 **Default value:** 
 ```tsx
 {
   fontSize: 16,
   overflow: 'hidden',
-  color: '#444', // '#ddd' for dark mode
   marginVertical: 4,
 }
 ```
@@ -114,8 +125,7 @@ Custom styles for the text inside the main Selector box.
 **Default value:** 
 ```tsx
 {
-  backgroundColor: 'white', // '#444' for dark mode
-  borderColor: 'black',
+  position: 'absolute',
   borderWidth: 0.5,
   overflow: 'hidden',
 }
@@ -125,13 +135,12 @@ Custom styles for the Selector dropdown list.
 
 ### `listTextStyle`
 
-**Type:** [`ViewStyle`](https://reactnative.dev/docs/view-style-props) <br />
+**Type:** [`TextStyle`](https://reactnative.dev/docs/text-style-props) <br />
 **Default value:** 
 ```tsx
 {
   fontSize: 16,
   paddingLeft: 8,
-  color: '#444', // '#ddd' for dark mode
 }
 ```
 Custom styles for the text inside the Selector dropdown list.
@@ -139,11 +148,10 @@ Custom styles for the text inside the Selector dropdown list.
 
 ### `selectedItemStyle`
 
-**Type:** [`ViewStyle`](https://reactnative.dev/docs/view-style-props) <br />
+**Type:** [`TextStyle`](https://reactnative.dev/docs/text-style-props) <br />
 **Default value:** 
 ```tsx
 {
-  backgroundColor: 'lightblue',
   fontWeight: 'bold',
 }
 ```
@@ -155,3 +163,25 @@ Custom styles for the active item inside the Selector dropdown list.
 **Type:** [`ColorValue`](https://reactnative.dev/docs/colors) <br />
 **Default value:** `black` or `white` for dark mode <br /><br />
 Custom color for the dropdown arrow inside the main Selector box.
+<br /><br />
+
+### `searchBoxStyle`
+
+**Type:** [`TextStyle`](https://reactnative.dev/docs/text-style-props) & [`ViewStyle`](https://reactnative.dev/docs/view-style-props) <br />
+**Default value:**
+```tsx
+{
+  paddingHorizontal: 8,
+  height: 40,
+  borderWidth: 1,
+  margin: 8,
+}
+```
+Cystom styles for the Selector search box.
+<br /><br />
+
+### `theme`
+
+**Type:** `'light'` | `'dark'` | `'system'` <br />
+**Default value:** `'system'` <br /><br />
+The theme of the application.
