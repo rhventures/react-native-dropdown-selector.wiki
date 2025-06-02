@@ -1,6 +1,8 @@
 ## Environment Setup
 
 Follow the instructions at [React Native: Set Up Your Environment](https://reactnative.dev/docs/set-up-your-environment).
+
+If you prefer, you can install Java 17 using an installer [here](https://www.oracle.com/java/technologies/javase/jdk17-archive-downloads.html) rather than using a package manager.
 <br /><br />
 
 ## Clone the Repository
