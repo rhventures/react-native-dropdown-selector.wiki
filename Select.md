@@ -33,13 +33,13 @@ These props are required to be utilized for the selector to function.
 <br /><br />
 
 ### `data`
-**Type:** <code>[Data](https://github.com/rhventures/react-native-dropdown-selector/wiki/Data)[]</code> <br /><br />
+**Type:** <code>[Data](Data)[]</code> <br /><br />
 The items the user will be able to select from.
 <br /><br />
 
 ### `onSelect`
 
-**Type:** <code>Function (data: [Data](https://github.com/rhventures/react-native-dropdown-selector/wiki/Data)) => void</code> <br /><br />
+**Type:** <code>Function (data: [Data](Data)) => void</code> <br /><br />
 The function that is called when the user selects an item from the Selector.
 <br /><br />
 
@@ -49,7 +49,7 @@ These props are not required, but may add functionality that can be helpful.
 
 ### `defaultValue`
 
-**Type:** [`Data`](https://github.com/rhventures/react-native-dropdown-selector/wiki/Data) <br />
+**Type:** [`Data`](Data) <br />
 **Default value:** `undefined` <br /><br />
 An item that is selected before the user interacts with the Selector.
 <br /><br />
