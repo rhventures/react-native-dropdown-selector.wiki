@@ -44,6 +44,7 @@ Run the following command while inside the `./example` directory. If using an em
 ```
 npm run android
 ```
+The example app should show up on your phone or emulator if you followed all the steps in [React Native: Set Up Your Environment](https://reactnative.dev/docs/set-up-your-environment).
 
 ### iOS
 To test and run the example app on iOS devices, go to `./example/ios` directory, and run the following commands:
@@ -55,7 +56,6 @@ Make sure you have an iOS device simulator running on Xcode, after all the depen
 ```
 npm run ios
 ```
-
-The example app should show up on your phone or emulator if you followed all the steps in [React Native: Set Up Your Environment](https://reactnative.dev/docs/set-up-your-environment).
+The example app should show up on your iOS simulator if you followed all the steps above. 
 
 Now, you should see changes you make to the component and example app show up on your device or emulator.
