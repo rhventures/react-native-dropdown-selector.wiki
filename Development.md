@@ -38,9 +38,22 @@ npm install
 
 ## Run the Example Project
 
+
+### Android
 Run the following command while inside the `./example` directory. If using an emulator, make sure that your emulator from Android Studio is already running.
 ```
 npm run android
+```
+
+### iOS
+To test and run the example app on iOS devices, go to `./example/ios` directory, and run the following commands:
+```
+bundle install
+bundle exec pod install
+```
+Make sure you have an iOS device simulator running on Xcode, after all the dependencies have been installed, run the following command:
+```
+npm run ios
 ```
 
 The example app should show up on your phone or emulator if you followed all the steps in [React Native: Set Up Your Environment](https://reactnative.dev/docs/set-up-your-environment).
